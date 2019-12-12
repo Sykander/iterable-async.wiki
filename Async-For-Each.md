@@ -21,7 +21,11 @@ async function asyncForEach(callback, [thisArg]) {...}
 const { asyncForEach } = require('iterable-async'),
   array = [1, 2, 3];
 
-asyncForEach(element => console.log('Resolved element ' + element), array);
+asyncForEach(async element => {
+  await somePromise(element);
+
+  console.log('Resolved element ' + element);
+}, array);
 ```
 ```
 // Resolved element 1
