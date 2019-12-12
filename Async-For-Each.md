@@ -16,6 +16,8 @@ async function asyncForEach(callback, [thisArg]) {...}
 
 ## Examples
 
+[Code Pen](https://runkit.com/sykander/async-for-each)
+
 ### Without binding the function
 ```
 const { asyncForEach } = require('iterable-async'),
