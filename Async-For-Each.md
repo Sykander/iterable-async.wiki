@@ -18,7 +18,7 @@ async function asyncForEach(callback, [thisArg]) {...}
 
 ## Examples
 
-### Without binding the function
+### As a function
 ```
 const { asyncForEach } = require('iterable-async'),
   array = [1, 2, 3];
@@ -35,7 +35,7 @@ asyncForEach(async element => {
 // Resolved element 3
 ```
 
-### Binding the method
+### As a method
 ```
 const { asyncForEach } = require('iterable-async'),
   array = [1, 2, 3];
