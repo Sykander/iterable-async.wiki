@@ -23,8 +23,6 @@ const { asyncForEach } = require('iterable-async'),
   array = [1, 2, 3];
 
 asyncForEach(async element => {
-  await somePromise(element);
-
   console.log('Resolved element ' + element);
 }, array);
 ```
@@ -42,8 +40,6 @@ const { asyncForEach } = require('iterable-async'),
 array.asyncForEach = asyncForEach;
 
 array.asyncForEach(async element => {
-  await somePromise(element);
-
   console.log('Resolved element ' + element);
 });
 ```
