@@ -27,7 +27,7 @@ const found = await asyncFind(async element => {
   return element > 2;
 }, array);
 
-console.log('Resolved element' + found);
+console.log('Resolved element ' + found);
 ```
 ```
 // Resolved element 3
@@ -43,7 +43,8 @@ array.asyncFind = asyncFind;
 const found = await array.asyncFind(async element => {
     return element > 2;
 });
-    console.log('Resolved element ' + found);
+
+console.log('Resolved element ' + found);
 ```
 ```
 // Resolved element 3
