@@ -1,4 +1,4 @@
-# Async For Each
+# Async Filter
 
 [![Try iterable-async on RunKit](https://badge.runkitcdn.com/iterable-async.svg)](https://npm.runkit.com/iterable-async)
 
