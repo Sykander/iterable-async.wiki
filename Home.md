@@ -1,3 +1,14 @@
+## Objects
+
+* Async Array
+
+### Async Array
+
+An Array class with additional async array methods.
+```
+class AsyncArray extends Array {...}
+```
+
 ## Methods
 
 * Async Filter
