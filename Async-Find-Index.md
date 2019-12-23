@@ -26,9 +26,7 @@ const { asyncFind } = require('iterable-async'),
 const found = await asyncFindIndex(async element => {
   return element > 2;
 }, array);
-
 console.log('Resolved Index ' + found);
-
 ```
 ```
 // Resolved Index 2
@@ -44,7 +42,6 @@ array.asyncFindIndex = asyncFindIndex;
 const found = await array.asyncFindIndex(async element => {
     return element > 2;
 });
-
 console.log('Resolved Index ' + found);
 ```
 ```
