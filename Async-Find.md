@@ -48,6 +48,5 @@ console.log('Resolved element' + found)
 });
 ```
 ```
-
 // Resolved element 3
 ```
