@@ -35,17 +35,19 @@ console.log('Resolved element' + found)
 
 ### As a method
 ```
-const { asyncForEach } = require('iterable-async'),
+const { asyncFind } = require('iterable-async'),
   array = [1, 2, 3];
 
-array.asyncForEach = asyncForEach;
+array.asyncFind = asyncFind;
 
-array.asyncForEach(async element => {
-  console.log('Resolved element ' + element);
+const found = await asyncFind(async element => {
+  return element > 2;
+}, array);
+
+console.log('Resolved element' + found)
 });
 ```
 ```
-// Resolved element 1
-// Resolved element 2
+
 // Resolved element 3
 ```
