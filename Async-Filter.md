@@ -26,6 +26,7 @@ const { asyncFilter } = require('iterable-async'),
 const found = await asyncFilter(async element => {
   return element > 2;
 }, array);
+
 console.log('Resolved Array ', ...found);
 ```
 ```
@@ -42,6 +43,7 @@ array.asyncFilter = asyncFilter;
 const found = await array.asyncFilter(async element => {
     return element > 2;
 });
+
 console.log('Resolved Array ', ...found);
 ```
 ```
