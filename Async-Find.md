@@ -27,7 +27,7 @@ const found = await asyncFind(async element => {
   return element > 2;
 }, array);
 
-console.log('Resolved element' + found)
+console.log('Resolved element' + found);
 ```
 ```
 // Resolved element 3
@@ -40,11 +40,8 @@ const { asyncFind } = require('iterable-async'),
 
 array.asyncFind = asyncFind;
 
-const found = await asyncFind(async element => {
-  return element > 2;
-}, array);
-
-console.log('Resolved element' + found)
+await array.asyncFind(async element => {
+  console.log('Resolved element ' + element);
 });
 ```
 ```
