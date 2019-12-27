@@ -47,5 +47,5 @@ const found = await array.asyncFilter(async element => {
 console.log('Resolved Array ', ...found);
 ```
 ```
-// Resolved Array 3,4,5
+// Resolved Array 3, 4, 5
 ```
