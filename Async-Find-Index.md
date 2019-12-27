@@ -21,7 +21,7 @@ async function asyncFind(callback, [thisArg]) {...}
 ### As a function
 ```
 const { asyncFind } = require('iterable-async'),
-  aarray = [1, 2, 3];
+  array = [1, 2, 3];
 
 const found = await asyncFindIndex(async element => {
   return element > 2;
