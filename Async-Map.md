@@ -47,5 +47,5 @@ const found = await array.asyncMap(async element => {
 console.log('Mapped new Array ', ...found);
 ```
 ```
-// Mapped new Array 3,4,5
+// Mapped new Array 3, 4, 5
 ```
