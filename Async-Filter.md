@@ -37,7 +37,9 @@ The range of elements processed by `asyncFilter()` is set before the first invoc
 
 Type Error will be thrown if the callback is not a function or if the method is bound on an object which isn't iterable.
 
-## Example
+## Examples
+
+### Filtering out small entries
 
 Code:
 ```
