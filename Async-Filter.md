@@ -9,7 +9,7 @@ Filter an iterable object asynchronously and resolve when all callbacks are reso
 * `callback` Async function to execute on each element. It accepts between one and three arguments:
   * `currentValue` The current element being processed in the iterable object.
   * `index` `optional` The index of `currentValue` in the iterable object.
-  * `array` `optional` The iterable object that `asyncForEach` was called upon.
+  * `array` `optional` The iterable object that `asyncFilter` was called upon.
 * `thisArg` `optional` Value to use as this when executing callback.
 
 ## Return Value
