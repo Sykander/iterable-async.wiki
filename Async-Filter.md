@@ -2,7 +2,7 @@
 
 [![Try iterable-async on RunKit](https://badge.runkitcdn.com/iterable-async.svg)](https://npm.runkit.com/iterable-async)
 
-Filter an iterable object asynchronously and resolve when all callbacks are resolved.
+The `asyncFilter()` method creates a new array with all elements that pass the test implemented by the provided asynchronous function.
 
 ## Parameters
 
