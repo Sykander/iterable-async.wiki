@@ -10,7 +10,7 @@ The `asyncFilter()` method creates a new array with all elements that pass the t
   * `currentValue` The current element being processed in the iterable object.
   * `index` `optional` The index of `currentValue` in the iterable object.
   * `array` `optional` The iterable object that `asyncFilter` was called upon.
-* `thisArg` `optional` Value to use as this when executing callback.
+* `thisArg` `optional` Value to use as `this` when executing `callback`.
 
 ## Return Value
 
