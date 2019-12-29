@@ -2,7 +2,7 @@
 
 [![Try iterable-async on RunKit](https://badge.runkitcdn.com/iterable-async.svg)](https://npm.runkit.com/iterable-async)
 
-The `asyncFilter()` method creates a new array with all elements that pass the test implemented by the provided asynchronous function.
+The `asyncFilter()` method **creates a new array** with all elements that pass the test implemented by the provided asynchronous function.
 
 ## Parameters
 
