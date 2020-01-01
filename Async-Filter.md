@@ -6,11 +6,11 @@ The `asyncFilter()` method **creates a new array** with all elements that pass t
 
 ## Parameters
 
-* `callback` Async function to execute on each element. It accepts between one and three arguments:
-  * `currentValue` The current element being processed in the iterable object.
-  * `index` `optional` The index of `currentValue` in the iterable object.
-  * `array` `optional` The iterable object that `asyncFilter` was called upon.
-* `thisArg` `optional` Value to use as `this` when executing `callback`.
+* **`callback`** Async function to execute on each element. It accepts between one and three arguments:
+  * **`currentValue`** The current element being processed in the iterable object.
+  * **`index`** |`optional` The index of `currentValue` in the iterable object.
+  * **`array`** |`optional` The iterable object that `asyncFilter` was called upon.
+* **`thisArg`** `optional` Value to use as `this` when executing `callback`.
 
 ## Return Value
 
@@ -35,7 +35,7 @@ The range of elements processed by `asyncFilter()` is set before the first invoc
 
 `TypeError`
 
-Type Error will be thrown if the callback is not a function or if the method is bound on an object which isn't iterable.
+Type Error will be thrown if the `callback` is not a function or if the method is bound on an object which isn't iterable.
 
 ## Examples
 
