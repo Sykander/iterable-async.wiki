@@ -1,0 +1,7 @@
+* [**Async Array**](https://github.com/Sykander/iterable-async/wiki/Async-Array)
+  * [*Async Filter*](https://github.com/Sykander/iterable-async/wiki/Async-Filter)
+  * [*Async Find*](https://github.com/Sykander/iterable-async/wiki/Async-Find)
+  * [*Async Find Index*](https://github.com/Sykander/iterable-async/wiki/Async-Find-Index)
+  * [*Async For Each*](https://github.com/Sykander/iterable-async/wiki/Async-For-Each)
+  * [*Async Map*](https://github.com/Sykander/iterable-async/wiki/Async-Map)
+  * [*Async Sort*](https://github.com/Sykander/iterable-async/wiki/Async-Sort)
