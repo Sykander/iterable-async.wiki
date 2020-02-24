@@ -1,5 +1,11 @@
 The `asyncFilter()` method **creates a new array** with all elements that pass the test implemented by the provided asynchronous function.
 
+## Syntax
+
+``` javascript
+asyncArr.asyncFilter(callback(currentValue[, index[, array]])[, thisArg])
+```
+
 ## Parameters
 
 * **`callback`** Async function to execute on each element. It accepts between one and three arguments:
