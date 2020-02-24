@@ -1,12 +1,8 @@
-# Async Find Index
-
-[![Try iterable-async on RunKit](https://badge.runkitcdn.com/iterable-async.svg)](https://npm.runkit.com/iterable-async)
-
 The **`asyncFindIndex()`** method returns the **index** of the first element in the iterable object **that satisfies the provided testing function**. Otherwise, it returns -1, indicating that no element passed the test.
 
 ## Syntax
 
-```
+``` javascript
 asyncArr.asyncFindIndex(callback(element[, index[, array]])[, thisArg])
 ```
 
@@ -50,7 +46,7 @@ Type Error will be thrown if the `callback` is not a function or if the method i
 ## Examples
 
 ### As a method
-```
+``` javascript
 const { asyncFind } = require('iterable-async'),
  array = [1, 2, 3];
 
@@ -62,6 +58,7 @@ const found = await array.asyncFindIndex(async element => {
 
 console.log('Resolved Index ' + found);
 ```
-```
-// Resolved Index 2
+
+``` bash
+Resolved Index 2
 ```
