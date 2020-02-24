@@ -1,7 +1,3 @@
-# Async Find
-
-[![Try iterable-async on RunKit](https://badge.runkitcdn.com/iterable-async.svg)](https://npm.runkit.com/iterable-async)
-
 The `asyncFind()` method returns the **value** of the **first element** in the provided iterable object that satisfies the provided testing function.
 
 ## Parameters
@@ -37,8 +33,7 @@ Type Error will be thrown if the callback is not a function or if the method is 
 
 ### Finding first large item
 
-Code:
-```
+``` javascript
 const { AsyncArray } = require('iterable-async'),
   asyncArray = AsyncArray.from([1, 2, 3, 4, 5]);
 
@@ -48,7 +43,7 @@ const found = await asyncArray.asyncFind(async element => {
 
 console.log('Resolved Element ', found);
 ```
-Console:
-```
-// Resolved Element 3
+
+``` bash
+Resolved Element 3
 ```
