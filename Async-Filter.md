@@ -37,8 +37,7 @@ Type Error will be thrown if the `callback` is not a function or if the method i
 
 ### Filtering out small entries
 
-Code:
-```
+``` javascript
 const { AsyncArray } = require('iterable-async'),
   asyncArray = AsyncArray.from([1, 2, 3, 4, 5]);
 
@@ -48,7 +47,7 @@ const found = await asyncArray.asyncFilter(async element => {
 
 console.log('Resolved Array ', ...found);
 ```
-Console:
-```
-// Resolved Array 3, 4, 5
+
+``` bash
+Resolved Array 3, 4, 5
 ```
