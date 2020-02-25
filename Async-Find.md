@@ -1,5 +1,11 @@
 The `asyncFind()` method returns the **value** of the **first element** in the provided iterable object that satisfies the provided testing function.
 
+## Syntax
+
+``` javascript
+asyncArr.asyncFind(callback(currentValue[, index[, array]])[, thisArg])
+```
+
 ## Parameters
 
 * `callback` Async function to execute on each element. It accepts between one and three arguments:
