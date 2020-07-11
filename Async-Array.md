@@ -2,7 +2,7 @@
 
 ## Description
 
-An `AsyncArray` is just like a regular `[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)`, except it also comes with additional asynchronous methods.
+An `AsyncArray` is just like a regular [`Array`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array), except it also comes with additional asynchronous methods.
 
 ## Common Operations
 
