@@ -2,8 +2,18 @@ The `asyncMap()` method **creates a new array** populated with the results of ca
 
 ## Syntax
 ``` javascript
-asyncArr.asyncMap(callback(currentValue[, index[, array]])[, thisArg])
+let new_array = await asyncArray.asyncMap(async function callback( currentValue[, index[, array]]) {
+    // return element for new_array
+}[, thisArg])
 ```
+
+## Parameters
+
+* **`callback`** Async function to execute on each element. It accepts between one and three arguments:
+  * **`currentValue`** The current element being processed in the iterable object.
+  * **`index`** |`optional` The index of `currentValue` in the iterable object.
+  * **`array`** |`optional` The iterable object that `asyncFilter` was called upon.
+* **`thisArg`** `optional` Value to use as `this` when executing `callback`.
 
 ## Examples
 
