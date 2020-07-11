@@ -3,7 +3,12 @@ The `asyncFilter()` method **creates a new array** with all elements that pass t
 ## Syntax
 
 ``` javascript
-asyncArr.asyncFilter(callback(currentValue[, index[, array]])[, thisArg])
+let newArray = await asyncArray.asyncFilter(
+    async function callback(currentValue[, index[, array]]) {
+        // test currentValue to pass filter
+    }
+    [, thisArg]
+);
 ```
 
 ## Parameters
