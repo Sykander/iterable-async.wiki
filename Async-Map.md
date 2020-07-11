@@ -1,20 +1,8 @@
+The `asyncMap()` method **creates a new array** populated with the results of calling a provided function on every element in the calling array.
+
 ## Syntax
 ``` javascript
 asyncArr.asyncMap(callback(currentValue[, index[, array]])[, thisArg])
-```
-
-## Docblock
-```
-/**
- * Async Map
- * Map an iterable object asynchronously and resolve when all callbacks are resolved
- * @async
- * @param {Function} callback - callback(currentValue, index, array)
- * @param {Object} [thisArg] - must be iterable
- * @return {Array}
- * @throws {TypeError}
- */
-async function asyncMap(callback, [thisArg]) {...}
 ```
 
 ## Examples
