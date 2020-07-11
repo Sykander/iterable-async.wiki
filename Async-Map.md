@@ -2,9 +2,12 @@ The `asyncMap()` method **creates a new array** populated with the results of ca
 
 ## Syntax
 ``` javascript
-let new_array = await asyncArray.asyncMap(async function callback( currentValue[, index[, array]]) {
-    // return element for new_array
-}[, thisArg])
+let new_array = await asyncArray.asyncMap(
+    async function callback(currentValue[, index[, array]]) {
+        // return element for new_array
+    }
+    [, thisArg]
+);
 ```
 
 ## Parameters
