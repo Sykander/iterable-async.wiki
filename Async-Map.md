@@ -1,10 +1,10 @@
-The `asyncMap()` method **creates a new array** populated with the results of calling a provided function on every element in the calling array.
+The `asyncMap()` method **creates a new array** populated with the results of calling a provided [**async**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) function on every element in the calling array.
 
 ## Syntax
 ``` javascript
-let new_array = await asyncArray.asyncMap(
+let newArray = await asyncArray.asyncMap(
     async function callback(currentValue[, index[, array]]) {
-        // return element for new_array
+        // test currentValue for newArray
     }
     [, thisArg]
 );
