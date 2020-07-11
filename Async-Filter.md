@@ -1,4 +1,4 @@
-The `asyncFilter()` method **creates a new array** with all elements that pass the test implemented by the provided [**asynchronous**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) function.
+The `asyncFilter()` method **creates a new array** with all elements that pass the test implemented by the provided [**async**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) function.
 
 ## Syntax
 
