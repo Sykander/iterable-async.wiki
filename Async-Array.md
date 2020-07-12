@@ -22,7 +22,14 @@ Creates `AsyncArray` object.
 
 ## Static Methods
 
-pending
+* [Async Filter](#user-content-async-filter)
+* [Async Find Index](#user-content-async-find-index)
+* [Async Find](#user-content-async-find)
+* [Async For Each](#user-content-async-for-each)
+* [Async Map Sort](#user-content-async-map-sort)
+* [Async Map](#user-content-async-map)
+* [Async Reduce](#user-content-async-reduce)
+* [Async Sort](#user-content-async-sort)
 
 ## AsyncArray instances
 
