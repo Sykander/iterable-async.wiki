@@ -11,11 +11,11 @@ class AsyncArray extends Array {...}
 
 ## Methods
 
-* Async Filter
-* Async Find
-* Async Find Index
-* Async For Each
-* Async Map
+* [Async Filter](#user-content-async-filter)
+* [Async Find](#user-content-async-find)
+* [Async Find Index](#user-content-async-find-index)
+* [Async For Each](#user-content-async-for-each)
+* [Async Map](#user-content-async-map)
 
 ### [Async Filter](https://github.com/Sykander/iterable-async/wiki/Async-Filter) 
 
